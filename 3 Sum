@@ -1,0 +1,36 @@
+#include<iostream>
+using namespace std;
+
+
+int main(){ 
+   int n=6;
+   int x=27;
+   int ans;
+   
+   
+   int A[6]={1,5,8,9,10,15};
+   for(int i=0;i<n-2;i++){
+    ans=x-A[i];
+    
+    
+   
+   
+int st=i+1;
+int end=n-1;
+   
+while(st<end){
+    if(A[st]+A[end]==ans){
+       
+        cout<<A[i]<<" "<<A[st]<<" "<<A[end]<<" ";
+        end--;
+    }else if(A[st]+A[end]>ans){
+        end--;
+    }else{
+        st++;
+    }
+}
+   }
+
+
+  return 0;
+      }
