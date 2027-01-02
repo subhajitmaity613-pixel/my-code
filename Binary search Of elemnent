@@ -1,0 +1,28 @@
+#include<iostream>
+using namespace std;
+int main(){ 
+   int n=6;
+   int key=15;  
+   int A[6]={1,5,8,9,10,15};
+   int st=0;
+   int end=n-1;
+   int index=-1;
+   while(st<=end){
+    int mid=(st+end)/2;
+    if(A[mid]==key){
+        index=mid;
+        break;   
+    }else if(A[mid]<key){
+         st=mid+1;
+    }else{
+        end=mid-1;
+    }
+   }
+   if(index!=-1){
+   cout<<"Index Is: "<<index<<endl;  
+   } else{
+    cout<<"Element Not Found"<<endl;
+   }
+
+  return 0;
+      }
